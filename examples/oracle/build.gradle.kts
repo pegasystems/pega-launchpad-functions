@@ -16,9 +16,9 @@ repositories {
 }
 
 dependencies {
-    implementation(platform("com.fasterxml.jackson:jackson-bom:2.23.0"))
-    implementation("com.oracle.oci.sdk:oci-java-sdk-objectstorage-generated:3.104.0")
-    implementation("com.oracle.oci.sdk:oci-java-sdk-common-httpclient-jersey:3.104.0")
+    implementation(platform("com.fasterxml.jackson:jackson-bom:2.23.1"))
+    implementation("com.oracle.oci.sdk:oci-java-sdk-objectstorage-generated:3.105.0")
+    implementation("com.oracle.oci.sdk:oci-java-sdk-common-httpclient-jersey:3.105.0")
     // gson will be supplied by the shared script
 }
 
