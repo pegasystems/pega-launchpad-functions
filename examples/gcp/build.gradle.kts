@@ -18,8 +18,8 @@ repositories {
 val junitVersion = extra["PegaLaunchpadFunctionsJunitVersion"].toString()
 
 dependencies {
-    implementation(platform("com.google.cloud:libraries-bom:26.96.0"))
-    implementation(platform("com.fasterxml.jackson:jackson-bom:2.23.0"))
+    implementation(platform("com.google.cloud:libraries-bom:26.97.0"))
+    implementation(platform("com.fasterxml.jackson:jackson-bom:2.23.1"))
     implementation("com.google.cloud:google-cloud-storage")
     implementation("com.google.auth:google-auth-library-credentials")
 }
