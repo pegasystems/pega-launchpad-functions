@@ -20,7 +20,7 @@ val junitVersion = extra["PegaLaunchpadFunctionsJunitVersion"].toString()
 
 dependencies {
     // module-specific AWS deps
-    implementation(platform("software.amazon.awssdk:bom:2.61.4"))
+    implementation(platform("software.amazon.awssdk:bom:2.61.7"))
     implementation(platform("io.netty:netty-bom:4.2.22.Final"))
     implementation("org.apache.httpcomponents.client5:httpclient5:5.7")
     implementation("software.amazon.awssdk:s3")
