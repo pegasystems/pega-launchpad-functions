@@ -19,7 +19,7 @@ repositories {
 val junitVersion = extra["PegaLaunchpadFunctionsJunitVersion"].toString()
 
 dependencies {
-    implementation(platform("com.squareup.okio:okio-bom:3.18.2"))
+    implementation(platform("com.squareup.okio:okio-bom:3.19.0"))
     implementation("org.apache.httpcomponents.client5:httpclient5:5.7")
     // gson is provided by shared script via useGson flag
     implementation("com.google.maps:google-maps-services:2.2.0")
